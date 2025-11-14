@@ -1,0 +1,17 @@
+{
+    "servers": {
+        "unifiedmcpserver": {
+            "type": "stdio",
+            "command": "node",
+            "args": [
+                "C:/Users/pradhkum/OneDrive - Capgemini/Desktop/Playwright/index9.cjs",
+                "--head",
+                "--browser",
+                "msedge",
+                "--isolated",
+                "--licensekey",
+                "cHJhZGhrdW1ATElOLTVDRDUzMDg4NTd8MTc2NTQ1MTM0NTQzNA==.50502747fcf42d750282f57fc76edff0dfbd7a715e62f4c9228932dedf3ed50e"
+            ]
+        }
+    }
+}
